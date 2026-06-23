@@ -1,0 +1,10 @@
+{
+  "project_id": "YOUR_PROJECT_ID",
+  "username": "YOUR_USERNAME", 
+  "password": "YOUR_PASSWORD",
+  "default_recipient_id": "YOUR_DEFAULT_RECIPIENT_ID",
+  "_comment": "Update the values above with your actual credentials",
+  "_example_project_id": "1744832155",
+  "_example_username": "rriyaz",
+  "_example_recipient_id": "1744994995"
+}
